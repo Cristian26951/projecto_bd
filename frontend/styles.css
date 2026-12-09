@@ -770,6 +770,173 @@ textarea:focus {
   background-color: #fca5a5;
 }
 
+/* --- Reseñas --- */
+#formularioResena select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1f2937;
+  font: inherit;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+#formularioResena select:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+}
+
+#formularioResena textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+#listaResenas {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tarjeta-resena {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fffb 100%);
+  box-shadow: 0 2px 8px rgba(5, 150, 105, 0.06);
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+
+.tarjeta-resena:hover {
+  transform: translateY(-2px);
+  border-color: #a7f3d0;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.1);
+}
+
+.resena-encabezado,
+.resena-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.resena-producto {
+  color: #064e3b;
+  font-size: 1.05rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.resena-cliente,
+.resena-meta {
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.resena-cliente strong {
+  color: #374151;
+}
+
+.resena-estrella {
+  flex: 0 0 auto;
+  color: #d97706;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.resena-comentario {
+  padding: 12px 14px;
+  border-left: 3px solid #34d399;
+  border-radius: 0 8px 8px 0;
+  background-color: #f0fdf4;
+  color: #374151;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.resena-detalles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.detalle-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  overflow-wrap: anywhere;
+}
+
+.detalles-pros {
+  background-color: #ecfdf5;
+  color: #065f46;
+}
+
+.detalles-contras {
+  background-color: #fff7ed;
+  color: #9a3412;
+}
+
+.resena-etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.etiqueta-mongo {
+  padding: 4px 10px;
+  border: 1px solid #a7f3d0;
+  border-radius: 999px;
+  background-color: #ecfdf5;
+  color: #047857;
+  font-size: 0.78rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.resena-footer {
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #ecfdf5;
+}
+
+.tarjeta-resena .acciones {
+  flex: 0 0 auto;
+}
+
+.tarjeta-resena .acciones button {
+  padding: 7px 12px;
+}
+
+.tarjeta-resena .acciones button:first-child {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.tarjeta-resena .acciones button:first-child:hover {
+  background-color: #a7f3d0;
+}
+
+.tarjeta-resena .acciones button:last-child {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.tarjeta-resena .acciones button:last-child:hover {
+  background-color: #fecaca;
+}
+
 /* --- Pie de Página (Footer) --- */
 .footer {
   background-color: #064e3b;
@@ -786,12 +953,31 @@ textarea:focus {
     grid-template-columns: 1fr;
   }
 
+  .resena-encabezado,
+  .resena-footer {
+    flex-wrap: wrap;
+  }
+
   .fila-contacto {
     grid-template-columns: 1fr;
   }
 
   .nav-links {
     display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .tarjeta-resena {
+    padding: 16px;
+  }
+
+  .resena-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta-resena .acciones {
+    width: 100%;
   }
 }
 
