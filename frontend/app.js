@@ -252,10 +252,10 @@ if (formContacto) {
   formContacto.addEventListener("submit", async (e) => {
     e.preventDefault();
 
-    const nombre = document.getElementById("contactoNombre").value.trim();
-    const email = document.getElementById("contactoEmail").value.trim();
-    const asunto = document.getElementById("contactoAsunto").value.trim();
-    const mensaje = document.getElementById("contactoMensaje").value.trim();
+    const nombre = document.getElementById("nombre").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const asunto = document.getElementById("asunto").value.trim();
+    const mensaje = document.getElementById("mensaje").value.trim();
     const botonSubmit = formContacto.querySelector("button[type='submit']");
 
     try {
