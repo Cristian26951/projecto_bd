@@ -244,7 +244,9 @@ async function eliminarProducto(id) {
   }
 }
 
-const listaMensajes = document.getElementById("listaMensajes");
+const listaMensajes =
+  document.getElementById("listaMensajes") ||
+  document.getElementById("listaContactos");
 const btnRecargarMensajes = document.getElementById("btnRecargarMensajes");
 
 // 5. Formulario de contacto (POST /contacto)
