@@ -21,7 +21,7 @@
         <a class="logo" href="index.html">Mi<strong>Tienda</strong></a>
         <nav class="nav-links">
           <a href="index.html">Inicio</a>
-          <a href="productos.html">Productos</a>
+          <a href="productos.html" class="activo">Productos</a>
           <a href="resenas.html">Reseñas</a>
           <a href="contacto.html">Contacto</a>
         </nav>
@@ -39,16 +39,16 @@
           <h2 id="tituloFormulario">Registrar Producto</h2>
 
           <form id="formularioProducto">
-            <!-- Campo oculto par almacenarel ID en caso de edición-->
+            <!-- Campo oculto para almacenar el ID y la URL actual en caso de edición -->
             <input type="hidden" id="productoId" value="" />
-            <input type="hidden" id="imagenUrlActuañ" value="" />
+            <input type="hidden" id="imagenUrlActual" value="" />
 
             <div class="campo">
               <label for="nombre">Nombre del producto:</label>
               <input
                 type="text"
                 id="nombre"
-                placeholder="Ej: Camiseta básica"
+                placeholder="Ej: Teclado mecánico RGB"
                 required
               />
             </div>
@@ -59,7 +59,7 @@
                 type="number"
                 id="precio"
                 step="0.01"
-                placeholder="Ej: 25000"
+                placeholder="Ej: 150000"
                 required
               />
             </div>
@@ -70,7 +70,7 @@
             </div>
 
             <div class="campo">
-              <label for="imagenArchivo">Imagen del producto</label>
+              <label for="imagenArchivo">Imagen del producto:</label>
               <input
                 type="file"
                 id="imagenArchivo"
@@ -78,7 +78,7 @@
                 class="input-archivo"
               />
               <small class="ayuda-campo"
-                >Puedes elegir una imagen de tu galeria</small
+                >Puedes elegir una imagen de tu galería</small
               >
 
               <!-- Contenedor de vista previa de la imagen seleccionada o actual -->
@@ -90,9 +90,9 @@
                 <img
                   id="vistaPreviaImagen"
                   src=""
-                  alt="vista previa del producto"
+                  alt="Vista previa del producto"
                 />
-                <span id="textoVistaPrevia">Imagen Seleccionada</span>
+                <span id="textoVistaPrevia">Imagen seleccionada</span>
               </div>
             </div>
 
